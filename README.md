@@ -4,7 +4,7 @@ This project demonstrates a simple text summarization web application built usin
 
 ## Demo
 
-You can try out a live demo of the app on Hugging Face Spaces: https://huggingface.co/spaces/antonsoloviev/text-summarization-app
+You can try out a live demo of the app on Hugging Face Spaces: https://huggingface.co/spaces/tonymerx/text-summarization-app
 
 ## Project Description
 
@@ -74,7 +74,7 @@ This project is licensed under the MIT - see the LICENSE file for details.
 
 Contact:
 
-Anton Soloviev - UpWork: https://www.upwork.com/freelancers/~01b9d171164a005062
+Anthony Mercer - UpWork: https://www.upwork.com/freelancers/~01b9d171164a005062
 
 ------------------
 
