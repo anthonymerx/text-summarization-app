@@ -36,7 +36,7 @@ Usage:
 1) Clone this repository:
 
 ```bash
-git clone https://github.com/antonsoo/text-summarization-app/
+git clone https://github.com/anthonymerx/text-summarization-app/
 ```
 
 2) Navigate to the project directory:
